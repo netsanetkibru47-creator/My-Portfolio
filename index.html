@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+
+  <!-- Free icons for programming languages and tools -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+  <!-- Connects the CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP MENU -->
+  <header>
+    <h3 class="logo">Netsanet</h3>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO: the first thing people see -->
+  <section id="home">
+    <div class="hero-text">
+      <p class="small">Hello, I'm</p>
+      <h1>Netsanet</h1>
+      <p class="typing">I build <span>fast websites, React apps and APIs.</span></p>
+      <a class="button" href="#projects">See my work</a>
+    </div>
+  </section>
+
+ <!-- SKILLS: each skill has an icon. The <i> tag is the icon. -->
+<section id="skills">
+  <h2>My skills</h2>
+
+  <div class="skill-grid">
+    <div class="skill-box">
+      <h3>Frontend</h3>
+      <span><i class="devicon-html5-plain colored"></i> HTML</span>
+      <span><i class="devicon-css3-plain colored"></i> CSS</span>
+      <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+      <span><i class="devicon-react-original colored"></i> React</span>
+    </div>
+
+    <div class="skill-box">
+      <h3>Backend</h3>
+      <span><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+      <span><i class="devicon-express-original"></i> Express.js</span>
+    </div>
+
+    <div class="skill-box">
+      <h3>Database</h3>
+      <span><i class="devicon-mysql-plain colored"></i> MySQL</span>
+    </div>
+  </div>
+</section>
+
+  <!-- PROJECTS -->
+    <section id="projects">
+    <h2>My projects</h2>
+        <div class="card">
+      <h3>My AI Assistant</h3>
+      <p>A chat assistant that sends your question to an AI API and types the answer back. It saves your past questions in a history sidebar, and you can click one to ask it again.</p>
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">REST API</span>
+      <br>
+      <a class="github-link" href="https://github.com/netsanetkibru47-creator/MY-AI-Assistant" target="_blank">
+        <i class="devicon-github-original"></i> View on GitHub
+      </a>
+    </div>
+
+        <div class="card">
+        <h3>Home For Pizza</h3>
+        <p>A pizza recipe website. Visitors can browse pizza recipes, share their own new recipe, and send feedback on the recipes they try.</p>
+        <span class="tag">React</span>
+        <span class="tag">Tailwind CSS</span>
+        <br>
+        <a class="github-link" href="https://github.com/netsanetkibru47-creator/Home-For-Pizza-Tailwind" target="_blank">
+            <i class="devicon-github-original"></i> View on GitHub
+        </a>
+        </div>
+
+            <div class="card">
+      <h3>Book API</h3>
+      <p>A REST API for a book collection. It can list all books, filter them by genre, find one book by its id, and count the books. It also returns a clear error when a book is not found.</p>
+      <span class="tag">Node.js</span>
+      <span class="tag">Express.js</span>
+      <span class="tag">REST API</span>
+      <br>
+      <a class="github-link" href="https://github.com/netsanetkibru47-creator/Book-api" target="_blank">
+        <i class="devicon-github-original"></i> View on GitHub
+      </a>
+    </div>
+
+        <div class="card">
+      <h3>Lost and Found Backend API</h3>
+      <p>A REST API for a campus lost and found. It stores found items with a category, location and date, checks the data before saving, and lets you mark an item as claimed. Tested with Postman.</p>
+      <span class="tag">Node.js</span>
+      <span class="tag">Express.js</span>
+      <span class="tag">MySQL</span>
+      <span class="tag">Postman</span>
+      <br>
+      <a class="github-link" href="https://github.com/netsanetkibru47-creator/Lost-and-Found-Backend-API" target="_blank">
+        <i class="devicon-github-original"></i> View on GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT: Send opens the visitor's email app. Change the email address! -->
+     <section id="contact">
+    <h2>Contact me</h2>
+
+    <p>
+      Email me at
+      <a class="github-link" href="mailto:netsanetkibru47@gmail.com?subject=Hello from your portfolio">netsanetkibru47@gmail.com</a>
+    </p>
+
+    <p>
+      <a class="github-link" href="https://github.com/netsanetkibru47-creator" target="_blank">
+        <i class="devicon-github-original"></i> My GitHub profile
+      </a>
+    </p>
+
+    <!-- Option 2: the form. Change the email in action="" -->
+    <form action="mailto:netsanetkibru47@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Your email" required>
+      <textarea name="message" placeholder="Your message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Made by Netsanet</p>
+  </footer>
+
+</body>
+</html>
